@@ -20,56 +20,54 @@
     {
       "id": "voyages",
       "nom": "Voyages"
+    },
+    {
+      "id": "boldor2026",
+      "nom": "Bol d'or 2026"
     }
   ],
   "photos": [
     {
-      "fichier": "images/paysages/photo-01.jpg",
-      "titre": "Brume du matin",
-      "dossier": "paysages",
-      "date": "2026-11-28"
-    },
-    {
-      "fichier": "images/urbain/photo-02.jpg",
       "titre": "Lignes de fuite",
       "dossier": "urbain",
-      "date": "2026-11-21"
+      "date": "2026-11-21",
+      "fichier": "images/urbain/photo-02.jpg"
     },
     {
-      "fichier": "images/portraits/photo-03.jpg",
       "titre": "Regard d'automne",
       "dossier": "portraits",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "fichier": "images/portraits/photo-03.jpg"
     },
     {
-      "fichier": "images/voyages/photo-04.jpg",
       "titre": "Ruelle au crépuscule",
       "dossier": "voyages",
-      "date": "2026-11-02"
+      "date": "2026-11-02",
+      "fichier": "images/voyages/photo-04.jpg"
     },
     {
-      "fichier": "images/paysages/photo-05.jpg",
       "titre": "Heure bleue",
       "dossier": "paysages",
-      "date": "2026-10-25"
+      "date": "2026-10-25",
+      "fichier": "images/paysages/photo-05.jpg"
     },
     {
-      "fichier": "images/urbain/photo-06.jpg",
       "titre": "Reflets de pluie",
       "dossier": "urbain",
-      "date": "2026-10-12"
+      "date": "2026-10-12",
+      "fichier": "images/urbain/photo-06.jpg"
     },
     {
-      "fichier": "images/voyages/photo-07.jpg",
       "titre": "Sur la côte",
       "dossier": "voyages",
-      "date": "2026-09-30"
+      "date": "2026-09-30",
+      "fichier": "images/voyages/photo-07.jpg"
     },
     {
-      "fichier": "images/portraits/photo-08.jpg",
       "titre": "Lumière douce",
       "dossier": "portraits",
-      "date": "2026-09-18"
+      "date": "2026-09-18",
+      "fichier": "images/portraits/photo-08.jpg"
     }
   ],
   "biographie": {
