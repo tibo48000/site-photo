@@ -1,0 +1,82 @@
+{
+  "site": {
+    "nom": "Prénom Nom",
+    "accroche": "Photographie",
+    "formulaireUrl": "https://formspree.io/f/VOTRE_ID"
+  },
+  "dossiers": [
+    {
+      "id": "paysages",
+      "nom": "Paysages"
+    },
+    {
+      "id": "portraits",
+      "nom": "Portraits"
+    },
+    {
+      "id": "urbain",
+      "nom": "Urbain"
+    },
+    {
+      "id": "voyages",
+      "nom": "Voyages"
+    }
+  ],
+  "photos": [
+    {
+      "fichier": "images/paysages/photo-01.jpg",
+      "titre": "Brume du matin",
+      "dossier": "paysages",
+      "date": "2026-11-28"
+    },
+    {
+      "fichier": "images/urbain/photo-02.jpg",
+      "titre": "Lignes de fuite",
+      "dossier": "urbain",
+      "date": "2026-11-21"
+    },
+    {
+      "fichier": "images/portraits/photo-03.jpg",
+      "titre": "Regard d'automne",
+      "dossier": "portraits",
+      "date": "2026-11-14"
+    },
+    {
+      "fichier": "images/voyages/photo-04.jpg",
+      "titre": "Ruelle au crépuscule",
+      "dossier": "voyages",
+      "date": "2026-11-02"
+    },
+    {
+      "fichier": "images/paysages/photo-05.jpg",
+      "titre": "Heure bleue",
+      "dossier": "paysages",
+      "date": "2026-10-25"
+    },
+    {
+      "fichier": "images/urbain/photo-06.jpg",
+      "titre": "Reflets de pluie",
+      "dossier": "urbain",
+      "date": "2026-10-12"
+    },
+    {
+      "fichier": "images/voyages/photo-07.jpg",
+      "titre": "Sur la côte",
+      "dossier": "voyages",
+      "date": "2026-09-30"
+    },
+    {
+      "fichier": "images/portraits/photo-08.jpg",
+      "titre": "Lumière douce",
+      "dossier": "portraits",
+      "date": "2026-09-18"
+    }
+  ],
+  "biographie": {
+    "portrait": "images/portrait.jpg",
+    "sousTitre": "Quelques mots sur moi et sur ma façon de photographier.",
+    "introduction": "Présente-toi ici : ton prénom, d'où tu viens, depuis quand tu fais de la photo et ce qui t'a donné envie de t'y mettre.",
+    "demarche": "Décris ce que tu cherches à montrer : les ambiances, les lumières, les sujets qui te touchent, ton approche (spontanée, posée, en voyage, en ville…).",
+    "materiel": "Si tu le souhaites, indique ton boîtier, tes objectifs ou ta façon de retoucher tes images."
+  }
+}

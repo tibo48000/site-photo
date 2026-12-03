@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Photographie</title>
+  <meta name="description" content="Me contacter pour une question, une collaboration ou un projet.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <header class="site-header" id="header"></header>
+
+  <main>
+    <h1 class="titre-page anim-entree">Contact</h1>
+    <p class="sous-titre anim-entree">Une question, une collaboration, une demande de tirage ? Écris-moi, je réponds dès que possible.</p>
+
+    <form class="formulaire anim-entree" id="formContact" method="POST">
+      <label>Nom
+        <input type="text" name="nom" required autocomplete="name">
+      </label>
+      <label>Adresse e-mail
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>Sujet
+        <input type="text" name="sujet">
+      </label>
+      <label>Message
+        <textarea name="message" required></textarea>
+      </label>
+      <input class="cache" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div>
+        <button class="bouton" type="submit">Envoyer le message</button>
+        <p class="message-statut sous-titre" id="statut" role="status"></p>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

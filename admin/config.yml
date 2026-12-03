@@ -1,0 +1,61 @@
+backend:
+  name: github
+  repo: tibo48000/site-photo
+  branch: main
+
+# Dossier où les images téléversées depuis ton ordinateur seront enregistrées
+media_folder: "images"
+public_folder: "images"
+
+locale: "fr"
+
+collections:
+  - name: "gestion_site"
+    label: "Gestion du Portfolio"
+    files:
+      - name: "contenu"
+        label: "Photos, Dossiers & Informations"
+        file: "data.json"
+        fields:
+          - label: "Paramètres généraux"
+            name: "site"
+            widget: "object"
+            fields:
+              - { label: "Ton nom (logo et pied de page)", name: "nom", widget: "string" }
+              - { label: "Sous-titre / Accroche", name: "accroche", widget: "string", required: false }
+              - { label: "URL du formulaire de contact (Formspree / Web3Forms)", name: "formulaireUrl", widget: "string", required: false }
+
+          - label: "Dossiers (Catégories)"
+            name: "dossiers"
+            widget: "list"
+            summary: "{{fields.nom}} (id: {{fields.id}})"
+            fields:
+              - { label: "Identifiant unique (sans espace ni accent, ex: paysages)", name: "id", widget: "string" }
+              - { label: "Nom affiché dans le menu (ex: Paysages)", name: "nom", widget: "string" }
+
+          - label: "Mes Photos"
+            name: "photos"
+            widget: "list"
+            summary: "{{fields.titre}} — [{{fields.dossier}}] ({{fields.date}})"
+            fields:
+              - { label: "Titre de la photo", name: "titre", widget: "string" }
+              - label: "Dossier"
+                name: "dossier"
+                widget: "relation"
+                collection: "gestion_site"
+                file: "contenu"
+                search_fields: ["dossiers.*.nom", "dossiers.*.id"]
+                value_field: "dossiers.*.id"
+                display_fields: ["dossiers.*.nom"]
+              - { label: "Date de publication", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - { label: "Fichier image", name: "fichier", widget: "image" }
+
+          - label: "Page Biographie"
+            name: "biographie"
+            widget: "object"
+            fields:
+              - { label: "Photo portrait", name: "portrait", widget: "image", required: false }
+              - { label: "Sous-titre", name: "sousTitre", widget: "string", required: false }
+              - { label: "Introduction", name: "introduction", widget: "text", required: false }
+              - { label: "Ma démarche", name: "demarche", widget: "text", required: false }
+              - { label: "Matériel", name: "materiel", widget: "text", required: false }
